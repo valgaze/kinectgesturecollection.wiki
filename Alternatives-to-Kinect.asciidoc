@@ -1,0 +1,67 @@
+Nuitrack
+https://nuitrack.com
+
+Docs: http://download.3divi.com/Nuitrack/doc/Overview_page.html
+
+Built/maintained by a Russian firm named 3divi.com also known as VicoVR.com They've built various sensors to bring Kinect-like gesture interaction to smartphones (ARM/Android & other embedded platforms.)
+
+PLATFORM: SDK for Windows/Linux/Android, no Mac
+
+USER LIMITS: Maximum 2 users tracked
+
+TECHNIQUE: Blackbox/trade-secret algorithm for gesture detection
+
+EVALUATION: Can download a time-restricted sdk for evaluation immediately
+
+GESTURES: "There are 6 possible types of gestures: waving, swipe left, swipe right, swipe up, swipe down and push"
+
+TRAIN GESTURES: Unclear if any tooling/software to train custom gestures
+
+COST: $20 to $30 USD, per-device & OS
+
+Orbbec & Nuitrack announced a face-recognition partnership (no word on gestures) in 2017: http://3divi.com/news/99-3divi-and-orbbec-2017
+
+Sell a device called "TVico" which is evidently a rebranded Orbbec Persee.
+
+Gestoos (non-Orbbec bundled version)
+http://gestoos.com/
+
+Docs (incomplete): http://www.gestoos.com/doxygen-samples/index.html#intro
+
+Built by fezo from Spain
+
+PLATFORM: SDK for Win/Mac/Linux ARM/Android (the "Gestoos SDK Bundle for Orbbec" version appears to only work for Windows)
+
+USER LIMITS: Unclear
+
+TECHNIQUE: Unclear
+
+EVALUATION: Need to contact their team & await response
+
+GESTURES: Unclear
+
+TRAIN GESTURES: Unclear if any tooling/software to train custom gestures
+
+GOTCHAS:
+
+Registration step needed to be run for each machine (must have internet connectivity for initial registration): "If this [registration] file is present, you will not need online connection for further executions. Note that registration keys are provided in a per-machine basis, so execution of the registered programs in other machines is not allowed."
+
+OBT: Orbbec Bodytracking SDK
+https://orbbec3d.com/bodytracking-sdk/1
+Note: At time of writing in Feb 2018, Astra SDK 2.0 has Orbbec Body Tracking integrated for Windows, Linux, and Android but not yet MacOS (still on version 0.5.0)
+
+PLATFORM: Windows, Linux, Unity, no OSX yet at time of writing
+
+USER LIMITS: 6 bodies
+
+TECHNIQUE: Track 19 joints >> skeleton
+
+EVALUATION: Download v2.0 for platform directly: https://orbbec3d.com/bodytracking-sdk/1
+
+GESTURES: Proprietary system for hand pose detection
+
+LICENSE: TBD-- email info@orbbec3d.com if specific licensing questions, free to try meantime
+
+TRAIN GESTURES: No indication of tooling
+
+GOTCHAS:
